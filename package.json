@@ -1,0 +1,27 @@
+{
+  "name": "api_restaurante",
+  "version": "1.0.0",
+  "description": "Api para gerenciar pedidos",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "knex": "node --import tsx ./node_modules/.bin/knex",
+    "lint": "biome lint .",
+    "format": "biome format --write ."
+  },
+  "author": "Jeferson Gutierrez",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.2",
+    "@types/express": "^4.17.23",
+    "@types/node": "^20.14.12",
+    "express": "^4.21.2",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "knex": "^3.1.0",
+    "sqlite3": "^5.1.7",
+    "zod": "^3.23.8"
+  }
+}
